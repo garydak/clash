@@ -2,7 +2,7 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ru.list
 # Upstream attribution: MetaCubeX/meta-rules-dat and v2fly/domain-list-community
 # Exact domains remain DOMAIN; +. domains become DOMAIN-SUFFIX.
-# Rule count: 1190
+# Rule count: 1191
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -1051,6 +1051,7 @@ DOMAIN-SUFFIX,vkuservideo.net
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,vmailru.net
 DOMAIN-SUFFIX,volganet.net
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,vscale.blog
 DOMAIN-SUFFIX,vscale.io
 DOMAIN-SUFFIX,vtb-direct.com
