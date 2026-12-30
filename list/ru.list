@@ -2,7 +2,7 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ru.list
 # Upstream attribution: MetaCubeX/meta-rules-dat and v2fly/domain-list-community
 # Exact domains remain DOMAIN; +. domains become DOMAIN-SUFFIX.
-# Rule count: 1179
+# Rule count: 1183
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -633,6 +633,7 @@ DOMAIN-SUFFIX,maritimebank.com
 DOMAIN-SUFFIX,mc.yandex.ru
 DOMAIN-SUFFIX,mcc250.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mcs.st
+DOMAIN-SUFFIX,mediascope.net
 DOMAIN-SUFFIX,medrocket.me
 DOMAIN-SUFFIX,medsi.com
 DOMAIN-SUFFIX,medsi.pro
@@ -949,6 +950,7 @@ DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tips.tips
 DOMAIN-SUFFIX,tiwi.pro
+DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
@@ -1106,6 +1108,8 @@ DOMAIN-SUFFIX,xn--p1acf
 DOMAIN-SUFFIX,xn--p1ai
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yadro.com
+DOMAIN-SUFFIX,yadro.ru
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yandex
 DOMAIN-SUFFIX,yandex-ad.cn
